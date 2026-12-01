@@ -34,7 +34,7 @@ For help with your lists or restoring a purchase, or to suggest a feature, email
 
 ### 隱私權聯絡方式
 
-如對本政策有疑問，可透過[開發者的公開聯絡頁面](https://github.com/RainFur/simple-list-privacy/issues)提出一般問題。留言會公開顯示，請勿附上私人清單、收據或個人資料。
+如對本政策有疑問，歡迎來信至 [theotherapplab@gmail.com](mailto:theotherapplab@gmail.com)。一般問題也可以透過[開發者的公開聯絡頁面](https://github.com/RainFur/simple-list-privacy/issues)提出。留言會公開顯示，請勿附上私人清單、收據或個人資料。
 
 ## Privacy Policy
 
@@ -58,4 +58,4 @@ This version includes no third-party advertising or behavioral analytics tools. 
 
 ### Privacy questions
 
-For general privacy questions, use the [developer’s public contact page](https://github.com/RainFur/simple-list-privacy/issues). Posts are public. Please keep personal information, receipts and private lists out of your message.
+For privacy questions, email [theotherapplab@gmail.com](mailto:theotherapplab@gmail.com). You can also post general questions on the [developer’s public contact page](https://github.com/RainFur/simple-list-privacy/issues). Posts are public. Please keep personal information, receipts and private lists out of your message.
