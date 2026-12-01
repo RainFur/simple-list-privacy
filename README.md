@@ -2,6 +2,16 @@
 
 [繁體中文](#隱私權政策) · [English](#privacy-policy)
 
+## 使用者支援 · Support
+
+如果你在使用清單或回復購買時遇到問題，或想提出功能建議，歡迎來信。回報問題時，請附上 App 版本、裝置型號，以及問題發生前的操作步驟。
+
+For help with your lists or restoring a purchase, or to suggest a feature, email us. When reporting a problem, please include your app version, device model, and the steps that led to the issue.
+
+**客服信箱 · Email**　[theotherapplab@gmail.com](mailto:theotherapplab@gmail.com)
+
+[繁體中文支援頁](https://rainfur.github.io/simple-list-privacy/support.html#zh) · [English support page](https://rainfur.github.io/simple-list-privacy/support.html#en)
+
 ## 隱私權政策
 
 適用於 iOS 版 1.0 · 2026 年 12 月 1 日
